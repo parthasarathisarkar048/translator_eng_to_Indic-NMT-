@@ -90,20 +90,20 @@ The system includes a benchmarking module in `evaluation/metrics.py`. You can ca
 **NLTK BLEU**: Token-based alignment score.
 
 ##  Project Structure
-```text
+```
 .
-app.py              # FastAPI Web Server
- model/
-   translator.py   # IndicTrans2 Inference Logic
-utils/
-   transliterate.py # Script conversion utilities
- frontend/
-    index.html      # Modern UI
-evaluation/
-     metrics.py      # Performance benchmarking
+│app.py              # FastAPI Web Server
+│model/
+│   └translator.py    # IndicTrans2 Inference Logic
+│utils/
+│    └transliterate.py # Script conversion utilities
+│frontend/
+│    └index.html      # Modern UI
+│evaluation/
+     └metrics.py      # Performance benchmarking
+
+```
 
 
-
-
-Author
-Parthsarathi
+## Author
+Parth Sarathi Sarkar
