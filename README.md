@@ -80,7 +80,7 @@ Simply open `frontend/index.html` in your web browser.
 | English | Tamil   | Tamil      | IndicTrans2-en-indic  |
 
 ### NOTE
-## The current version uses the `en-indic` model. For Indic-to-English translation, additional model weights `indic-en` must be downloaded and configured in `model/translator.py`.
+The current version uses the `en-indic` model. For Indic-to-English translation, additional model weights `indic-en` must be downloaded and configured in `model/translator.py`.
 
 ## Evaluation & Metrics
 
@@ -106,4 +106,4 @@ The system includes a benchmarking module in `evaluation/metrics.py`. You can ca
 
 
 ## Author
-Parth Sarathi Sarkar
+Partha Sarathi Sarkar
